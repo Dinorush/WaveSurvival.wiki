@@ -156,3 +156,35 @@ Prevents this wave from ending until all previous waves have ended. Useful for b
 - Type: bool
 - Default: false
 </details>
+
+<details>
+  <summary><b>HealthGainOnEnd</b></summary>
+Heals all players by this fraction of their health when the wave ends (e.g. 0.2 = 20% heal).
+
+- Type: float
+- Default: 0
+</details>
+
+<details>
+  <summary><b>MainAmmoGainOnEnd</b></summary>
+Refills all players' main weapon ammo by this fraction of their reserves, using ammo pack values (e.g. 0.2 = 1 ammopack use).
+
+- Type: float
+- Default: 0
+</details>
+
+<details>
+  <summary><b>SpecialAmmoGainOnEnd</b></summary>
+Refills all players' special weapon ammo by this fraction of their reserves, using ammo pack values (e.g. 0.2 = 1 ammopack use).
+
+- Type: float
+- Default: 0
+</details>
+
+<details>
+  <summary><b>ToolAmmoGainOnEnd</b></summary>
+Refills all players' tool ammo by this fraction of their reserves, using tool pack values (e.g. 0.2 = 1 tool pack use).
+
+- Type: float
+- Default: 0
+</details>
