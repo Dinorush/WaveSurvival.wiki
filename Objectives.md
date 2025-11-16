@@ -102,6 +102,8 @@ A list of sequence objects that specify which waves to spawn and the events tied
 The wave to use, by ID. Alternatively accepts a list of waves, from which the waves are randomly chosen without replacement. The number of waves picked is determined by EventData; if the list runs out of options, it is refilled.
 
 - Type: Wave ID | List[Wave ID | [Wave ID, Weight]]
+  - Wave ID: int
+  - Weight: float
 - Examples
   - "Wave One": Only chooses "Wave One"
   - ["Wave One", "Wave One Alt"]: Picks randomly between the two waves.
