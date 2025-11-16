@@ -9,6 +9,7 @@ A list of spawn data objects that determine how many and which enemies to spawn.
 As a shorthand, an enemy ID can be used instead of a spawn data object to represent one specific enemy spawn.
 
 See Spawn Fields for details.
+
 - Type: List[Enemy ID | Spawn (object)]
 </details>
 
