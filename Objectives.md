@@ -56,7 +56,7 @@ Which warden objective event type stops this wave objective (it need not exist).
 The text to display when the waves are complete.
 
 - Type: string | int (TextDataBlock ID)
-- Default: "<u>All Waves Complete</u>"
+- Default: "\<u>All Waves Complete\</u>"
 </details>
 
 <details>
