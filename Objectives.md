@@ -92,7 +92,7 @@ A list of spawn paths that determine where enemies spawn. Enemies randomly pick 
   <summary><b>WaveSequences</b></summary>
 A list of sequence objects that specify which waves to spawn and the events tied to each one. Waves occur in the order they appear. This system allows you to randomize the order of specific sets of waves.
 
-- Type: List[WaveSequence] (object)
+- Type: List[WaveSequence (object)]
 </details>
 
 ### WaveSequence Fields
@@ -101,7 +101,7 @@ A list of sequence objects that specify which waves to spawn and the events tied
   <summary><b>Waves</b></summary>
 The wave to use, by ID. Alternatively accepts a list of waves, from which the waves are randomly chosen without replacement. The number of waves picked is determined by EventData; if the list runs out of options, it is refilled.
 
-- Type: Wave ID | List[Wave ID | [WaveID, Weight]]
+- Type: Wave ID | List[Wave ID | [Wave ID, Weight]]
 - Examples
   - "Wave One": Only chooses "Wave One"
   - ["Wave One", "Wave One Alt"]: Picks randomly between the two waves.
