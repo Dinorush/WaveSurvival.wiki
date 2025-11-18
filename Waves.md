@@ -23,7 +23,7 @@ The text to display when the wave is ongoing. Use [WAVE] to autofill the current
 
 <details>
   <summary><b>ScreamSize</b></summary>
-Size of the scream sound to play when the wave starts
+Size of the scream sound to play when the wave starts.
 
 - Values: Small, Medium, Big
 - Default: Small
@@ -31,7 +31,7 @@ Size of the scream sound to play when the wave starts
 
 <details>
   <summary><b>ScreamType</b></summary>
-The type of scream sound to play when the wave starts
+The type of scream sound to play when the wave starts.
 
 - Values: Striker, Shooter, Birther, Shadow, Tank, Flyer, Immortal, Bullrush, Pouncer, Striker_Berserk, Shooter_Spread, None
 - Default: Striker
@@ -101,4 +101,20 @@ The chance to randomize which spawn location this and future spawns will use. *N
 A list of warden objective events to execute when this spawn occurs.
 
 - Type: List[WardenObjectiveEvent]
+</details>
+
+<details>
+  <summary><b>SubWaveScreamSize</b></summary>
+Size of the scream sound to play when this spawn occurs.
+
+- Values: Small, Medium, Big
+- Default: Small
+</details>
+
+<details>
+  <summary><b>SubWaveScreamType</b></summary>
+The type of scream sound to play when this spawn occurs.
+
+- Values: Striker, Shooter, Birther, Shadow, Tank, Flyer, Immortal, Bullrush, Pouncer, Striker_Berserk, Shooter_Spread, None
+- Default: None
 </details>
