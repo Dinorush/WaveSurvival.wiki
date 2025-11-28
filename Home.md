@@ -12,7 +12,11 @@ This folder contains the data that defines a wave objective. These specify which
 
 ## Data
 
-This folder contains several subfolders that each hold certain data. These allow you to create data with IDs that you can reference elsewhere, reducing tedious duplication or making your files cleaner.
+This folder contains several subfolders that each hold certain objects. Within these subfolders, you can create the corresponding objects with text IDs.
+
+These text IDs can be used in place of an object of the same type anywhere else. For instance, instead of defining an EventData object with the same information for every wave in Main, you could create an EventData with ID "Baseline" in Data/Events and use "Baseline" in Main instead.
+
+The Data folder is entirely optional, but is useful to reduce tedious duplication and keep your main files slim.
 
 # Live Edit
 
