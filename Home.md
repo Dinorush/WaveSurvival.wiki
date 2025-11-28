@@ -12,7 +12,7 @@ This folder contains the data that defines a wave survival objective. These spec
 
 ## Data
 
-This folder contains several subfolders that each hold certain objects. Within these subfolders, you can create the corresponding objects with text IDs.
+This folder contains subfolders for certain objects (Enemies, Spawns, Waves, Events). Within these subfolders, you can create the corresponding objects with text IDs.
 
 These text IDs can be used in place of an object of the same type anywhere else. For instance, instead of defining an EventData object with the same information for every wave in Main, you could create an EventData with ID "Baseline" in Data/Events and use "Baseline" in Main instead.
 
