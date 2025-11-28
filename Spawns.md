@@ -1,4 +1,4 @@
-Determines how many and which enemies to spawn. As a shorthand, an enemy ID can be used instead of an object to represent one specific enemy spawn.
+Used by [Waves](https://github.com/Dinorush/WaveSurvival/wiki/Waves). Determines how many and which enemies to spawn. As a shorthand, an enemy ID can be used instead of an object to represent one specific enemy spawn.
 
 - Type: Enemy ID | object
 
