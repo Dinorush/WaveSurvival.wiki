@@ -1,10 +1,10 @@
-Objectives files can contain a single objective object or a list of objective objects. The template file only generates with a single objective object.
+Main files can contain a single object or a list of objects. The template file only generates with a single object.
 
 ## Fields
 
 <details>
   <summary><b>Level</b></summary>
-The level this objective applies to.
+The level this wave survival applies to.
 
 - Accepted Formats
   - Main Level Layout ID (int)
@@ -13,7 +13,7 @@ The level this objective applies to.
 
 <details>
   <summary><b>DimensionIndex</b></summary>
-The dimension this objective applies to.
+The dimension this wave survival applies to.
 
 - Type: eDimensionIndex
 - Default: "Reality"/0
@@ -37,7 +37,7 @@ The amount of time in seconds before the first wave spawns. If 0, requires the h
 
 <details>
   <summary><b>StartEvent</b></summary>
-Which warden objective event type triggers this wave objective (it need not exist). If "None"/0, starts immediately when entering the dimension.
+Which warden objective event type triggers this wave survival (it need not exist). If "None"/0, starts immediately when entering the dimension.
 
 - Type: eWardenObjectiveEventType
 - Default: "None"/0
@@ -45,7 +45,7 @@ Which warden objective event type triggers this wave objective (it need not exis
 
 <details>
   <summary><b>StopEvent</b></summary>
-Which warden objective event type stops this wave objective (it need not exist). Does not despawn enemies or trigger any warden events the skipped waves would have ran.
+Which warden objective event type stops this wave survival (it need not exist). Does not despawn enemies or trigger any warden events the skipped waves would have ran.
 
 - Type: eWardenObjectiveEventType
 - Default: "None"/0
@@ -99,10 +99,10 @@ A list of sequence objects that specify which waves to spawn and the events tied
 
 <details>
   <summary><b>Waves</b></summary>
-The wave to use, by ID. Alternatively accepts a list of waves, from which the waves are randomly chosen without replacement. The number of waves picked is determined by EventData; if the list runs out of options, it is refilled.
+The wave to use. Alternatively accepts a list of waves, from which the waves are randomly chosen without replacement. The number of waves picked is determined by Events; if the list runs out of options, it is refilled.
 
-- Type: Wave ID | List[Wave ID | [Wave ID, Weight]]
-  - Wave ID: int
+- Type: Wave | List[Wave | [Wave, Weight]]
+  - Wave: [Wave ID | Wave Object](https://github.com/Dinorush/WaveSurvival/wiki/Waves)
   - Weight: float
 - Examples
   - "Wave One": Only chooses "Wave One"
@@ -111,80 +111,9 @@ The wave to use, by ID. Alternatively accepts a list of waves, from which the wa
 </details>
 
 <details>
-  <summary><b>EventData</b></summary>
-A single object or a list of objects that defines events and timers for the wave(s). The number of EventData objects determines the number of waves pulled from Waves. Event datas are used in the order that they appear.
+  <summary><b>Events</b></summary>
+A single Event or a list of Events that define events and timers for the wave(s). The number of Event objects determines the number of waves pulled from Waves. Events are used in the order that they appear.
 
-- Type: EventData (object) | List[EventData]
-</details>
-
-### EventData Fields
-
-<details>
-  <summary><b>EventsOnWaveStart</b></summary>
-A list of warden objective events to execute when the wave starts.
-
-- Type: List[WardenObjectiveEvent]
-</details>
-
-<details>
-  <summary><b>EventsOnWaveEnd</b></summary>
-A list of warden objective events to execute when the wave ends.
-
-- Type: List[WardenObjectiveEvent]
-</details>
-
-<details>
-  <summary><b>TimeToNextOnStart</b></summary>
-Time in seconds until the next wave is forcibly started. If 0, the next wave will never be forced. This wave will not execute EventsOnWaveEnd until all its enemy spawns are killed.
-
-- Type: float
-- Default: 0
-</details>
-
-<details>
-  <summary><b>TimeToNextOnEnd</b></summary>
-Time in seconds until the next wave is forcibly started after this wave ends. If 0, the next wave will never be forced. This time can never exceed the time left over from TimeToNextOnStart, if also used.
-
-- Type: float
-- Default: 60
-</details>
-
-<details>
-  <summary><b>EndOnAllWavesEnd</b></summary>
-Prevents this wave from ending until all previous waves have ended. Useful for boss waves to force the players to clean up all remaining enemies.
-
-- Type: bool
-- Default: false
-</details>
-
-<details>
-  <summary><b>HealthGainOnEnd</b></summary>
-Heals all players by this fraction of their health when the wave ends (e.g. 0.2 = 20% heal).
-
-- Type: float
-- Default: 0
-</details>
-
-<details>
-  <summary><b>MainAmmoGainOnEnd</b></summary>
-Refills all players' main weapon ammo by this fraction of their reserves, using ammo pack values (e.g. 0.2 = 1 ammopack use).
-
-- Type: float
-- Default: 0
-</details>
-
-<details>
-  <summary><b>SpecialAmmoGainOnEnd</b></summary>
-Refills all players' special weapon ammo by this fraction of their reserves, using ammo pack values (e.g. 0.2 = 1 ammopack use).
-
-- Type: float
-- Default: 0
-</details>
-
-<details>
-  <summary><b>ToolAmmoGainOnEnd</b></summary>
-Refills all players' tool ammo by this fraction of their reserves, using tool pack values (e.g. 0.2 = 1 tool pack use).
-
-- Type: float
-- Default: 0
+- Type: Event | List[Event]
+  - Event: [Event ID | Event Object](https://github.com/Dinorush/WaveSurvival/wiki/Events)
 </details>
