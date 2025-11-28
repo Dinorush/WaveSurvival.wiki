@@ -8,7 +8,7 @@ WaveSurvival contains two primary folders. If the WaveSurvival folder doesn't ex
 
 ## Main
 
-This folder contains the data that defines a wave objective. These specify which level to apply to, how the waves start, what waves are used, and more.
+This folder contains the data that defines a wave survival objective. These specify which level to apply to, how the waves start, what waves are used, and more.
 
 ## Data
 
