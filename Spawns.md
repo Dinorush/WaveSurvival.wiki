@@ -53,7 +53,7 @@ The chance to randomize which spawn location this and future spawns will use onc
 
 <details>
   <summary><b>SubWaveMaxCount</b></summary>
-Prevents this and future spawns from occurring until this many enemies are alive in the wave. Ignored if 0.
+Prevents this and future spawns from occurring until fewer than this many enemies are alive in the wave. Ignored if 0.
 
 - Type: int
 - Default: 0
