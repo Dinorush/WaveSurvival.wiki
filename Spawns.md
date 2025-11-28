@@ -29,7 +29,7 @@ How many enemies are spawned per second.
 
 <details>
   <summary><b>SpawnInterval</b></summary>
-The amount of spawns (including cost) within each interval. Used by other interval fields.
+The amount of spawns (including cost) allowed for an interval. Used by other interval fields.
 
 - Type: int
 - Default: 0
