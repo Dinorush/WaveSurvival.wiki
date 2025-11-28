@@ -98,7 +98,7 @@ A list of sequence objects that specify which waves to spawn and the events tied
 ### WaveSequence Fields
 
 <details>
-  <summary><b>Waves</b></summary>
+  <summary><b>Wave | Waves</b></summary>
 The wave to use. Alternatively accepts a list of waves, from which the waves are randomly chosen without replacement. The number of waves picked is determined by Events; if the list runs out of options, it is refilled.
 
 - Type: Wave | List[Wave | [Wave, Weight]]
@@ -111,7 +111,7 @@ The wave to use. Alternatively accepts a list of waves, from which the waves are
 </details>
 
 <details>
-  <summary><b>Events</b></summary>
+  <summary><b>Event | Events</b></summary>
 A single Event or a list of Events that define events and timers for the wave(s). The number of Event objects determines the number of waves pulled from Waves. Events are used in the order that they appear.
 
 - Type: Event | List[Event]
