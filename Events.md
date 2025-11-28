@@ -1,4 +1,4 @@
-Used in [Main](https://github.com/Dinorush/WaveSurvival/wiki/Main). Determines the timer for a wave on start/end, warden events to run on start/end, and supplies to grant on end.
+Used in [Main](https://github.com/Dinorush/WaveSurvival/wiki/Main) for a wave. Determines the timer for the wave on start/end, warden events to run on start/end, and supplies to grant on end.
 
 ## Fields
 
