@@ -6,19 +6,9 @@ Used by [Waves](https://github.com/Dinorush/WaveSurvival/wiki/Waves). Determines
 
 <details>
   <summary><b>Enemies</b></summary>
-A list of enemies to randomly spawn from (with replacement). If Count is 0, one of each is spawned regardless of weight. Cost determines how many spawns the enemy consumes from the total Count when chosen.
+The list of enemies to randomly spawn from (with replacement). If Count is 0, one of each is spawned regardless of weight/cost.
 
-- Type: List[Enemy ID | [Enemy ID, Weight] | [Enemy ID, Weight, Cost]]
-  - Enemy ID: int
-  - Weight: float
-  - Cost: int
-- Defaults
-  - Weight: 1
-  - Cost: 1
-- Examples
-  - [1, 2, 3]: Spawns any of enemy IDs 1, 2, 3
-  - [1, [2, 0.5], [3, 0.1]]: Same as above, but 2 is less likely and 3 is much less likely.
-  - [1, [2, 0.5, 2], [3, 0.1, 5]]: Same as above, but 2 consumes two spawns and 3 consumes five spawns.
+- Type: [Enemies List](https://github.com/Dinorush/WaveSurvival/wiki/Enemies)
 </details>
 
 <details>
