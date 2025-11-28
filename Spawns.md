@@ -37,7 +37,7 @@ The amount of spawns (including cost) allowed for an interval. Used by other int
 
 <details>
   <summary><b>SpawnDelayOnInterval</b></summary>
-Delay in seconds that enemy spawns are paused for once the SpawnInterval is reached.
+Delay in seconds that this and future spawns are paused for once the SpawnInterval is reached.
 
 - Type: float
 - Default: 0
