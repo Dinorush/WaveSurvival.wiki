@@ -28,6 +28,30 @@ How many enemies are spawned per second.
 </details>
 
 <details>
+  <summary><b>SpawnInterval</b></summary>
+The amount of spawns (including cost) within each interval. Used by other interval fields.
+
+- Type: int
+- Default: 0
+</details>
+
+<details>
+  <summary><b>SpawnDelayOnInterval</b></summary>
+Delay in seconds that enemy spawns are paused for once the SpawnInterval is reached.
+
+- Type: float
+- Default: 0
+</details>
+
+<details>
+  <summary><b>RandomDirectionChanceOnInterval</b></summary>
+The chance to randomize which spawn location this and future spawns will use once the SpawnInterval is reached.
+
+- Type: float
+- Default: 0
+</details>
+
+<details>
   <summary><b>SubWaveMaxCount</b></summary>
 Prevents this and future spawns from occurring until this many enemies are alive in the wave. Ignored if 0.
 
