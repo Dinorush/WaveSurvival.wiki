@@ -20,4 +20,4 @@ The Data folder is entirely optional, but is useful to reduce tedious duplicatio
 
 # Live Edit
 
-Live edit is partially supported. Saving a file will automatically update data, but if a wave objective is ongoing, it will *only* update the data the wave system pulls from (if Level and StartEvent are the same). Any ongoing timers/spawns are not guaranteed to change. If you need to modify the current/previous wave you will need to re-drop into the level.
+Live edit is partially supported. Saving a file will automatically update data, but if a wave objective is ongoing, it will *only* update the data the wave system uses later (if Level and StartEvent are the same). Any ongoing timers/spawns are not guaranteed to change. If you need to modify the current/previous wave you will need to re-drop into the level.
