@@ -4,15 +4,15 @@ If you have not used MTFO or mods that depend on its Custom folder before, I rec
 
 # Custom Files
 
-WaveSurvival reads in two types of files depending on which subfolder they're in. If the WaveSurvival folder doesn't exist, it will auto-generate these subfolders along with template files. You can create as many files or folders as you want inside these subfolders.
+WaveSurvival contains two primary folders. If the WaveSurvival folder doesn't exist, it will auto-generate these folders along with template files. You can create as many files or folders as you want inside these subfolders.
 
-## Objectives
+## Main
 
-This folder contains objective data. These specify which level to apply to, how the waves start, what waves are used, and more.
+This folder contains the data that defines a wave objective. These specify which level to apply to, how the waves start, what waves are used, and more.
 
-## Waves
+## Data
 
-This folder contains wave data. These primarily specify what enemies to spawn for a wave and are tied to text IDs.
+This folder contains several subfolders that each hold certain data. These allow you to create data with IDs that you can reference elsewhere, reducing tedious duplication or making your files cleaner.
 
 # Live Edit
 
