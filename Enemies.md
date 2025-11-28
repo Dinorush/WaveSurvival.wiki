@@ -8,6 +8,6 @@ Used by [Spawns](https://github.com/Dinorush/WaveSurvival/wiki/Spawns). A list o
   - Weight: 1
   - Cost: 1
 - Examples
-  - [1, 2, 3]: Spawns any of enemy IDs 1, 2, 3
+  - [1, 2, 3]: Spawns any of enemy IDs 1, 2, 3.
   - [1, [2, 0.5], [3, 0.1]]: Same as above, but 2 is less likely and 3 is much less likely.
   - [1, [2, 0.5, 2], [3, 0.1, 5]]: Same as above, but 2 consumes two spawns and 3 consumes five spawns.
