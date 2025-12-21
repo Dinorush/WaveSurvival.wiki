@@ -97,3 +97,11 @@ The type of scream sound to play when this spawn occurs.
 - Values: Striker, Shooter, Birther, Shadow, Tank, Flyer, Immortal, Bullrush, Pouncer, Striker_Berserk, Shooter_Spread, None
 - Default: None
 </details>
+
+<details>
+  <summary><b>HideFromTotalCount</b></summary>
+Hides this spawn from the total enemy count until its enemies actually spawn.
+
+- Type: bool
+- Default: false
+</details>
