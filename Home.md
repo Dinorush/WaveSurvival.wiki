@@ -6,7 +6,7 @@ If you have not used MTFO or mods that depend on its Custom folder before, I rec
 
 WaveSurvival contains two primary folders. If the WaveSurvival folder doesn't exist, it will auto-generate these folders along with template files. You can create as many files or folders as you want inside these subfolders.
 
-## Main
+## [Main](https://github.com/Dinorush/WaveSurvival/wiki/Main)
 
 This folder contains the data that defines a wave survival objective. These specify which level to apply to, how the waves start, what waves are used, and more.
 
