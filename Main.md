@@ -63,20 +63,6 @@ The text to display when the waves are complete.
   <summary><b>SpawnPaths</b></summary>
 A list of spawn paths that determine where enemies spawn. Enemies randomly pick from the last opened spawn location of every path. Spawn paths are sequential and only move one location at most when a door is opened.
 
-- Path Element Format: ZoneIndex | [ZoneIndex, AreaIndex] | [ZoneIndex, AreaIndex, Layer]
-  - A lone ZoneIndex or an AreaIndex of -1 uses the last area in the zone.
-- Examples
-  - [0, 1, 2, 3, 4]: Spawn in zone index 0 at its last area, then 1, 2, 3, and end at 4.
-  - [0, [1, 1], [3, 0], [0, 1, 2]]: Spawn in the last area of zone 0, then the second area of zone 1, then the first area of zone 3, then end at the second area of in overload.
-
-- Type: eWardenObjectiveEventType
-- Default: "None"/0
-</details>
-
-<details>
-  <summary><b>SpawnPaths</b></summary>
-A list of spawn paths that determine where enemies spawn. Enemies randomly pick from the last opened spawn location of every path. Spawn paths are sequential and only move one location at most when a door is opened.
-
 - Type: List[List[Path Element]]
 - Path Element Format: ZoneIndex | [ZoneIndex, AreaIndex] | [ZoneIndex, AreaIndex, Layer]
   - A lone ZoneIndex or an AreaIndex of -1 uses the last area in the zone.
