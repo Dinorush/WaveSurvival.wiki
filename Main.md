@@ -40,7 +40,7 @@ The amount of time in seconds before the first wave spawns. If 0, requires the h
 Which warden objective event type triggers this wave survival (it need not exist). If "None"/0, starts immediately when entering the dimension.
 
 - Type: eWardenObjectiveEventType
-- Default: "None"/0
+- Default: "None" | 0
 </details>
 
 <details>
@@ -48,7 +48,7 @@ Which warden objective event type triggers this wave survival (it need not exist
 Which warden objective event type stops this wave survival (it need not exist). Does not despawn enemies or trigger any warden events the skipped waves would have ran.
 
 - Type: eWardenObjectiveEventType
-- Default: "None"/0
+- Default: "None" | 0
 </details>
 
 <details>
@@ -69,9 +69,14 @@ A list of spawn paths that determine where enemies spawn. Enemies randomly pick 
 - Examples
   - [0, 1, 2, 3, 4]: Spawn in zone index 0 at its last area, then 1, 2, 3, and end at 4.
   - [0, [1, 1], [3, 0], [0, 1, 2]]: Spawn in the last area of zone 0, then the second area of zone 1, then the first area of zone 3, then end at the second area of in overload.
+</details>
 
-- Type: eWardenObjectiveEventType
-- Default: "None"/0
+<details>
+  <summary><b>SpawnDistance</b></summary>
+Distance in rooms away that waves try to spawn at, starting from SpawnPath. Specifically, waves pick a spawn point based on SpawnPath or SpawnLocation, then move closer if the room distance is above this number.
+
+- Type: int
+- Default: MaxValue (2147483647)
 </details>
 
 <details>
