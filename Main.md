@@ -75,8 +75,8 @@ A list of spawn paths that determine where enemies spawn. Enemies randomly pick 
   <summary><b>SpawnDistance</b></summary>
 Distance in rooms away that waves try to spawn at, starting from SpawnPath. Specifically, waves pick a spawn point based on SpawnPath or SpawnLocation, then move closer if the room distance is above this number.
 
-- Type: int
-- Default: MaxValue (2147483647)
+- Type: int | null
+- Default: null
 </details>
 
 <details>
