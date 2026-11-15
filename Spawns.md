@@ -118,6 +118,7 @@ Distance in rooms away that waves try to spawn at, starting from SpawnPath. Over
 - Default: null
 </details>
 
+<details>
   <summary><b>HideFromTotalCount</b></summary>
 Hides this spawn from the total enemy count until its enemies actually spawn.
 
