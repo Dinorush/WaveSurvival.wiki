@@ -69,7 +69,7 @@ Prevents this and future spawns from occurring until this many seconds have pass
 
 <details>
   <summary><b>RandomDirectionChance</b></summary>
-The chance to randomize which spawn location this and future spawns will use. The first spawn is always randomized.
+The chance to randomize which spawn location this and future spawns will use. The first spawn of a wave is always randomized.
 
 - Type: float
 - Default: 0
