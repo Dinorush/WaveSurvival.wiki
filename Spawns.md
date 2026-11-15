@@ -69,7 +69,7 @@ Prevents this and future spawns from occurring until this many seconds have pass
 
 <details>
   <summary><b>RandomDirectionChance</b></summary>
-The chance to randomize which spawn location this and future spawns will use. *Note: The first spawn is always randomized.*
+The chance to randomize which spawn location this and future spawns will use. _Note: The first spawn is always randomized._
 
 - Type: float
 - Default: 0
